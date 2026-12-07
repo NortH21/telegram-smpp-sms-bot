@@ -40,6 +40,9 @@ spec:
 #          initialDelaySeconds: 5
 #          periodSeconds: 10
         env:
+          # Base URL for the Telegram Bot API.
+          - name: TELEGRAM_API_URL
+            value: "https://tt.sipleg.ru:8443"
           - name: telegram_bot_token
             valueFrom:
               secretKeyRef:
